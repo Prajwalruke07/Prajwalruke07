@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="DocMind: Answers from your documents and highlights the source.">
+<style>.h{font:700 34px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff} .d{font:400 19px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#aab4d6} .k{font:500 16px ui-monospace,SFMono-Regular,Consolas,Menlo,monospace;fill:#ffe14d}
+.a{animation:m 3s ease-in-out infinite} .b{animation-delay:-1s} .z{animation-delay:-2s} @keyframes m{50%{opacity:.25}} @media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="398" height="298" rx="20" fill="#0c1029" stroke="#ffe14d" stroke-width="2"/>
+<text class="h" x="28" y="60">DocMind</text><text class="d" x="28" y="100">Answers from your documents</text><text class="d" x="28" y="128">and highlights the source.</text><rect x="28" y="168" width="300" height="8" rx="4" fill="#39406b"/><rect x="28" y="190" width="260" height="8" rx="4" fill="#39406b"/><rect x="28" y="212" width="320" height="8" rx="4" fill="#39406b"/><rect x="28" y="234" width="210" height="8" rx="4" fill="#39406b"/><rect class="a" x="24" y="185" width="268" height="18" rx="4" fill="#ffe14d" opacity=".75"/>
+<text class="k" x="28" y="272">Spring AI, Angular, RAG</text></svg>
