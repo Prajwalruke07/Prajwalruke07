@@ -14,6 +14,18 @@ I am a software engineer with 2.5+ years of experience. I build backends in Java
 
 Try TraceLens in your browser: [live demo](https://prajwalruke07.github.io/tracelens/)
 
+## Animated learning guides
+
+Small sites that explain each topic with a moving diagram, a short story and questions.
+
+| | |
+| --- | --- |
+| [Java](https://prajwalruke07.github.io/java-interview/) | [Spring Boot](https://prajwalruke07.github.io/spring-boot-interview/) |
+| [OOP](https://prajwalruke07.github.io/oops-interview/) | [Design patterns](https://prajwalruke07.github.io/design-patterns-interview/) |
+| [SQL](https://prajwalruke07.github.io/sql-interview/) | [Databases](https://prajwalruke07.github.io/database-interview/) |
+| [Microservices](https://prajwalruke07.github.io/microservices-interview/) | [Docker](https://prajwalruke07.github.io/docker-interview/) |
+| [Security](https://prajwalruke07.github.io/security-interview/) | [Frontend (React, Angular)](https://prajwalruke07.github.io/frontend-interview/) |
+
 ## What I work with
 
 ```yaml
