@@ -32,6 +32,7 @@ I am a software engineer with 2.5+ years of experience. I build backends in Java
   <a href="https://prajwalruke07.github.io/docker-interview/"><img src="assets/g-docker.svg" width="140" alt="Docker guide: And Kubernetes"></a>
   <a href="https://prajwalruke07.github.io/security-interview/"><img src="assets/g-security.svg" width="140" alt="Security guide: Auth and OWASP"></a>
   <a href="https://prajwalruke07.github.io/frontend-interview/"><img src="assets/g-frontend.svg" width="140" alt="Frontend guide: React and Angular"></a>
+  <a href="https://prajwalruke07.github.io/hr-interview/"><img src="assets/g-hr.svg" width="140" alt="HR round guide: Interview practice"></a>
 </p>
 
 <picture><source media="(max-width: 700px)" srcset="assets/h-stack-m.svg"><img src="assets/h-stack.svg" width="100%" alt="What I work with"></picture>
